@@ -1,11 +1,12 @@
-<!DOCTYPE html>
+
+    <!DOCTYPE html>
 <html>
 <head>
-    <title>JavaScript Assignments</title>
+    <title>JavaScript Assignments 1-20</title>
 </head>
 <body>
 
-    <!-- ================= CHAPTER 1 ================= -->
+    <!-- ==================== CHAPTER 1 ==================== -->
 
     <!-- QUESTION 1 -->
     <script>
@@ -39,38 +40,34 @@
     </script>
 
     <!-- QUESTION 7 -->
-    <!-- A. HEAD SECTION -->
-    
+    <!-- A. HEAD: move this script into the head section when practicing.
     <script>
         alert("Script in Head");
     </script>
-    
+    -->
 
-    <!-- B. BODY BEFORE PAGE HTML -->
-    
+    <!-- B. BODY BEFORE PAGE HTML: place script immediately after body opens.
     <script>
         alert("Script before page HTML");
     </script>
-    
+    -->
 
-    <!-- C. BODY INSIDE PAGE HTML -->
-    
+    <!-- C. BODY INSIDE PAGE HTML: place script between page elements.
     <h1>My Website</h1>
     <script>
         alert("Script inside page HTML");
     </script>
-    
+    -->
 
-    <!-- D. BODY AFTER PAGE HTML -->
-    
+    <!-- D. BODY AFTER PAGE HTML: place script after page elements, before body closes.
     <h1>My Website</h1>
     <script>
         alert("Script after page HTML");
     </script>
-    
+    -->
 
 
-    <!-- ================= CHAPTER 2 ================= -->
+    <!-- ==================== CHAPTER 2 ==================== -->
 
     <!-- QUESTION 1 -->
     <script>
@@ -90,8 +87,8 @@
 
     <!-- QUESTION 4 -->
     <script>
-        var studentName = "Jhone Doe";
-        var studentAge = "15 years old";
+        var studentName = "Alisha Imran";
+        var studentAge = "19 years old";
         var studentCourse = "Certified Mobile Application Development";
 
         alert(studentName);
@@ -107,7 +104,7 @@
 
     <!-- QUESTION 6 -->
     <script>
-        var email = "example@example.com";
+        var email = "alishaimran585@gmail.com";
         alert("My email address is " + email);
     </script>
 
@@ -130,11 +127,11 @@
     </script>
 
 
-    <!-- ================= CHAPTER 3 ================= -->
+    <!-- ==================== CHAPTER 3 ==================== -->
 
     <!-- QUESTION 1 -->
     <script>
-        var age = 17;
+        var age = 19;
         alert("I am " + age + " years old");
     </script>
 
@@ -146,22 +143,23 @@
 
     <!-- QUESTION 3 -->
     <script>
-        var birthYear = 2009;
+        var birthYear = 2007;
         document.write("My birth year is " + birthYear + "<br>");
         document.write("Data type of my declared variable is " + typeof birthYear + "<br>");
     </script>
 
     <!-- QUESTION 4 -->
     <script>
-        var visitorName = "John Doe";
+        var visitorName = "Alisha Imran";
         var productTitle = "T-shirt";
         var quantity = 5;
 
-        document.write(visitorName + " ordered " + quantity + " " + productTitle + "(s) on XYZ Clothing store.<br>");
+        document.write(visitorName + " ordered " + quantity + " " + productTitle +
+            "(s) on XYZ Clothing store.<br>");
     </script>
 
 
-    <!-- ================= CHAPTER 4 ================= -->
+    <!-- ==================== CHAPTER 4 ==================== -->
 
     <!-- QUESTION 1 -->
     <script>
@@ -187,14 +185,13 @@
     </script>
 
 
-    <!-- ================= CHAPTER 5 ================= -->
+    <!-- ==================== CHAPTER 5 ==================== -->
 
     <!-- QUESTION 1 -->
     <script>
         var num1 = 10;
         var num2 = 5;
         var sum = num1 + num2;
-
         document.write("<br>Sum of " + num1 + " and " + num2 + " is " + sum + "<br>");
     </script>
 
@@ -234,16 +231,14 @@
         var ticketPrice = 600;
         var totalTickets = 5;
         var ticketCost = ticketPrice * totalTickets;
-
-        document.write("Total cost of buying " + totalTickets + " tickets is " + ticketCost + " PKR<br>");
+        document.write("Total cost of buying " + totalTickets + " tickets is " +
+            ticketCost + " PKR<br>");
     </script>
 
     <!-- QUESTION 5 -->
     <script>
         var tableNumber = 4;
-
         document.write("<br>Multiplication table of " + tableNumber + "<br>");
-
         for (var i = 1; i <= 10; i++) {
             document.write(tableNumber + " x " + i + " = " + (tableNumber * i) + "<br>");
         }
@@ -253,12 +248,10 @@
     <script>
         var celsius = 25;
         var fahrenheit = (celsius * 9 / 5) + 32;
-
         document.write(celsius + "°C is " + fahrenheit + "°F<br>");
 
         var fahrenheitTemp = 70;
         var celsiusTemp = (fahrenheitTemp - 32) * 5 / 9;
-
         document.write(fahrenheitTemp + "°F is " + celsiusTemp + "°C<br>");
     </script>
 
@@ -287,7 +280,6 @@
         var totalMarks = 500;
         var obtainedMarks = 375;
         var percentage = (obtainedMarks / totalMarks) * 100;
-
         document.write("Total Marks: " + totalMarks + "<br>");
         document.write("Marks Obtained: " + obtainedMarks + "<br>");
         document.write("Percentage: " + percentage + "%<br>");
@@ -303,17 +295,15 @@
     <script>
         var arithmeticNumber = 5;
         var arithmeticResult = ((arithmeticNumber + 5) * 10) / 2;
-
         document.write("Result: " + arithmeticResult + "<br>");
     </script>
 
     <!-- QUESTION 11 -->
     <script>
         var currentYear = 2026;
-        var birthYearForAge = 2009;
+        var birthYearForAge = 2007;
         var age1 = currentYear - birthYearForAge;
         var age2 = age1 - 1;
-
         document.write("They are either " + age1 + " or " + age2 + " years old.<br>");
     </script>
 
@@ -322,7 +312,6 @@
         var radius = 5;
         var circumference = 2 * 3.142 * radius;
         var area = 3.142 * radius * radius;
-
         document.write("The circumference is " + circumference + "<br>");
         document.write("The area is " + area + "<br>");
     </script>
@@ -330,23 +319,21 @@
     <!-- QUESTION 13 -->
     <script>
         var favoriteSnack = "chocolate";
-        var currentAge = 17;
+        var currentAge = 19;
         var maximumAge = 80;
         var amountPerDay = 2;
-
         var totalSnacks = (maximumAge - currentAge) * 365 * amountPerDay;
-
-        document.write("You will need " + totalSnacks + " " + favoriteSnack +
-            " to last you until the ripe old age of " + maximumAge + ".<br>");
+        document.write("You will need " + totalSnacks +
+            " " + favoriteSnack + " to last you until the ripe old age of " +
+            maximumAge + ".<br>");
     </script>
 
 
-    <!-- ================= CHAPTER 6 ================= -->
+    <!-- ==================== CHAPTER 6 ==================== -->
 
     <!-- QUESTION 1 -->
     <script>
         var a = 10;
-
         document.write("<br>Result:<br>");
         document.write("The value of a is: " + a + "<br><br>");
 
@@ -380,14 +367,17 @@
     <!-- QUESTION 3 -->
     <script>
         var userInputName = prompt("Enter your name:");
-        document.write("<br>Welcome " + userInputName + "!<br>");
+        if (userInputName !== null && userInputName.trim() !== "") {
+            document.write("<br>Welcome " + userInputName + "!<br>");
+        }
     </script>
 
+    <!-- QUESTION 4 -->
+    <!-- The supplied Assignment #6 PDF has no question text for Question 4. -->
 
     <!-- QUESTION 5 -->
     <script>
         var userNumber = prompt("Enter a number:", "5");
-
         if (userNumber === null || userNumber === "") {
             userNumber = 5;
         } else {
@@ -395,7 +385,6 @@
         }
 
         document.write("<br>Multiplication Table of " + userNumber + "<br>");
-
         for (var j = 1; j <= 10; j++) {
             document.write(userNumber + " x " + j + " = " + (userNumber * j) + "<br>");
         }
@@ -408,7 +397,6 @@
         var subject3 = prompt("Enter third subject name:");
 
         var marksPerSubject = 100;
-
         var marks1 = Number(prompt("Enter obtained marks in " + subject1 + ":"));
         var marks2 = Number(prompt("Enter obtained marks in " + subject2 + ":"));
         var marks3 = Number(prompt("Enter obtained marks in " + subject3 + ":"));
@@ -426,45 +414,50 @@
         document.write("</table>");
     </script>
 
-    <!-- ================= CHAPTER 9-11 ================= -->
+    <!-- QUESTION 7 -->
+    <!-- The supplied Assignment #6 PDF has no question text for Question 7. -->
+
+
+    <!-- ==================== CHAPTER 9-11 ==================== -->
 
     <!-- QUESTION 1 -->
     <script>
         var city = prompt("Enter your city:");
-
-        if (city === "Karachi") {
+        city = city === null ? "" : city.trim();
+        if (city.toLowerCase() === "karachi") {
             document.write("<br>Welcome to city of lights<br>");
         }
     </script>
+
     <!-- QUESTION 2 -->
-
-var gender = prompt("Enter your gender:");
-
-if (gender !== null && gender.trim().toLowerCase() == "male") {
-    document.write("Good Morning Sir.");
-}
-else if (gender !== null && gender.trim().toLowerCase() == "female") {
-    document.write("Good Morning Ma'am.");
-}
+    <script>
+        var gender = prompt("Enter your gender:");
+        gender = gender === null ? "" : gender.toLowerCase().trim();
+        if (gender === "male") {
+            document.write("Good Morning Sir.<br>");
+        } else if (gender === "female") {
+            document.write("Good Morning Ma'am.<br>");
+        }
+    </script>
 
     <!-- QUESTION 3 -->
     <script>
         var signalColor = prompt("Enter traffic signal color:");
-
-        if (signalColor.toLowerCase() === "red") {
+        signalColor = signalColor === null ? "" : signalColor.toLowerCase().trim();
+        if (signalColor === "red") {
             document.write("Must Stop<br>");
-        } else if (signalColor.toLowerCase() === "yellow") {
+        } else if (signalColor === "yellow") {
             document.write("Ready to move<br>");
-        } else if (signalColor.toLowerCase() === "green") {
+        } else if (signalColor === "green") {
             document.write("Move now<br>");
         }
     </script>
 
     <!-- QUESTION 4 -->
     <script>
-        var fuel = Number(prompt("Enter remaining fuel in litres:"));
-
-        if (fuel < 0.25) {
+        var fuelInput = prompt("Enter remaining fuel in litres:");
+        var fuel = fuelInput === null || fuelInput.trim() === "" ? NaN : Number(fuelInput);
+        if (!isNaN(fuel) && fuel < 0.25) {
             document.write("Please refill the fuel in your car<br>");
         }
     </script>
@@ -472,31 +465,25 @@ else if (gender !== null && gender.trim().toLowerCase() == "female") {
     <!-- QUESTION 5 -->
     <script>
         var checkA = 4;
-
         if (++checkA === 5) {
             alert("given condition for variable a is true");
         }
 
         var checkB = 82;
-
         if (checkB++ === 83) {
             alert("given condition for variable b is true");
         }
 
         var checkC = 12;
-
         if (checkC++ === 13) {
             alert("condition 1 is true");
         }
-
         if (checkC === 13) {
             alert("condition 2 is true");
         }
-
         if (++checkC < 14) {
             alert("condition 3 is true");
         }
-
         if (checkC === 14) {
             alert("condition 4 is true");
         }
@@ -504,7 +491,6 @@ else if (gender !== null && gender.trim().toLowerCase() == "female") {
         var materialCost = 20000;
         var laborCost = 2000;
         var totalCostCheck = materialCost + laborCost;
-
         if (totalCostCheck === laborCost + materialCost) {
             alert("The cost equals");
         }
@@ -512,7 +498,6 @@ else if (gender !== null && gender.trim().toLowerCase() == "female") {
         if (true) {
             alert("True");
         }
-
         if (false) {
             alert("False");
         }
@@ -531,12 +516,10 @@ else if (gender !== null && gender.trim().toLowerCase() == "female") {
         var marksA = Number(prompt("Enter marks for " + subA + ":"));
         var marksB = Number(prompt("Enter marks for " + subB + ":"));
         var marksC = Number(prompt("Enter marks for " + subC + ":"));
-
         var totalMarks3 = Number(prompt("Enter total marks:"));
 
         var obtained3 = marksA + marksB + marksC;
         var percent3 = (obtained3 / totalMarks3) * 100;
-
         var grade, remarks;
 
         if (percent3 >= 80) {
@@ -563,7 +546,8 @@ else if (gender !== null && gender.trim().toLowerCase() == "female") {
     <!-- QUESTION 7 -->
     <script>
         var secretNumber = 7;
-        var guessedNumber = Number(prompt("Guess a number between 1 and 10:"));
+        var guessedInput = prompt("Guess a number between 1 and 10:");
+        var guessedNumber = guessedInput === null || guessedInput.trim() === "" ? NaN : Number(guessedInput);
 
         if (guessedNumber === secretNumber) {
             alert("Bingo! Correct answer");
@@ -576,18 +560,20 @@ else if (gender !== null && gender.trim().toLowerCase() == "female") {
 
     <!-- QUESTION 8 -->
     <script>
-        var divisibleNumber = Number(prompt("Enter a number:"));
-
-        if (divisibleNumber % 3 === 0) {
+        var divisibleInput = prompt("Enter a number:");
+        var divisibleNumber = divisibleInput === null || divisibleInput.trim() === "" ? NaN : Number(divisibleInput);
+        if (!isNaN(divisibleNumber) && divisibleNumber % 3 === 0) {
             document.write("The number is divisible by 3.<br>");
         }
     </script>
 
     <!-- QUESTION 9 -->
     <script>
-        var evenOddNumber = Number(prompt("Enter a number:"));
-
-        if (evenOddNumber % 2 === 0) {
+        var evenOddInput = prompt("Enter a number:");
+        var evenOddNumber = evenOddInput === null || evenOddInput.trim() === "" ? NaN : Number(evenOddInput);
+        if (isNaN(evenOddNumber)) {
+            document.write("Please enter a valid number.<br>");
+        } else if (evenOddNumber % 2 === 0) {
             document.write("The number is even.<br>");
         } else {
             document.write("The number is odd.<br>");
@@ -596,9 +582,11 @@ else if (gender !== null && gender.trim().toLowerCase() == "female") {
 
     <!-- QUESTION 10 -->
     <script>
-        var temperature = Number(prompt("Enter temperature:"));
-
-        if (temperature > 40) {
+        var temperatureInput = prompt("Enter temperature:");
+        var temperature = temperatureInput === null || temperatureInput.trim() === "" ? NaN : Number(temperatureInput);
+        if (isNaN(temperature)) {
+            document.write("Please enter a valid temperature.<br>");
+        } else if (temperature > 40) {
             document.write("It is too hot outside.<br>");
         } else if (temperature > 30) {
             document.write("The Weather today is Normal.<br>");
@@ -611,22 +599,25 @@ else if (gender !== null && gender.trim().toLowerCase() == "female") {
 
     <!-- QUESTION 11 -->
     <script>
-        var firstNumber = Number(prompt("Enter first number:"));
-        var secondNumber = Number(prompt("Enter second number:"));
+        var firstNumberInput = prompt("Enter first number:");
+        var secondNumberInput = prompt("Enter second number:");
+        var firstNumber = Number(firstNumberInput);
+        var secondNumber = Number(secondNumberInput);
         var operator = prompt("Enter operation (+, -, *, /, %):");
-
         var calculation;
 
-        if (operator === "+") {
+        if (firstNumberInput === null || secondNumberInput === null || firstNumberInput.trim() === "" || secondNumberInput.trim() === "" || operator === null) {
+            calculation = "Please enter valid numbers and an operation";
+        } else if (operator === "+") {
             calculation = firstNumber + secondNumber;
         } else if (operator === "-") {
             calculation = firstNumber - secondNumber;
         } else if (operator === "*") {
             calculation = firstNumber * secondNumber;
         } else if (operator === "/") {
-            calculation = firstNumber / secondNumber;
+            calculation = secondNumber === 0 ? "Cannot divide by zero" : firstNumber / secondNumber;
         } else if (operator === "%") {
-            calculation = firstNumber % secondNumber;
+            calculation = secondNumber === 0 ? "Cannot divide by zero" : firstNumber % secondNumber;
         } else {
             calculation = "Invalid operator";
         }
@@ -635,12 +626,12 @@ else if (gender !== null && gender.trim().toLowerCase() == "female") {
     </script>
 
 
-    <!-- ================= CHAPTER 12-13 ================= -->
+    <!-- ==================== CHAPTER 12-13 ==================== -->
 
     <!-- QUESTION 1 -->
     <script>
         var inputCharacter = prompt("Enter a number or a character:");
-        var characterCode = inputCharacter.charCodeAt(0);
+        var characterCode = inputCharacter === null || inputCharacter.length === 0 ? -1 : inputCharacter.charCodeAt(0);
 
         if (characterCode >= 48 && characterCode <= 57) {
             document.write("<br>Input is a number.<br>");
@@ -670,7 +661,6 @@ else if (gender !== null && gender.trim().toLowerCase() == "female") {
     <!-- QUESTION 3 -->
     <script>
         var signedNumber = Number(prompt("Enter a number:"));
-
         if (signedNumber > 0) {
             document.write("The number is positive.<br>");
         } else if (signedNumber < 0) {
@@ -682,9 +672,9 @@ else if (gender !== null && gender.trim().toLowerCase() == "female") {
 
     <!-- QUESTION 4 -->
     <script>
-        var vowelCharacter = prompt("Enter a single character:").toLowerCase();
-        var isVowel = "aeiou".includes(vowelCharacter);
-
+        var vowelInput = prompt("Enter a single character:");
+        var vowelCharacter = vowelInput === null ? "" : vowelInput.toLowerCase();
+        var isVowel = vowelCharacter.length === 1 && "aeiou".indexOf(vowelCharacter) !== -1;
         document.write(isVowel + "<br>");
     </script>
 
@@ -718,9 +708,10 @@ else if (gender !== null && gender.trim().toLowerCase() == "female") {
 
     <!-- QUESTION 7 -->
     <script>
-        var time = Number(prompt("Enter time in 24-hour format (e.g. 1900):"));
+        var timeInput = prompt("Enter time in 24-hour format (e.g. 1900):");
+        var time = timeInput === null || timeInput.trim() === "" ? NaN : Number(timeInput);
 
-        if (time >= 0 && time < 1200) {
+        if (!isNaN(time) && Number.isInteger(time) && time >= 0 && time <= 2359 && time % 100 < 60 && time >= 0 && time < 1200) {
             document.write("Good morning!<br>");
         } else if (time >= 1200 && time < 1700) {
             document.write("Good afternoon!<br>");
@@ -734,7 +725,7 @@ else if (gender !== null && gender.trim().toLowerCase() == "female") {
     </script>
 
 
-    <!-- ================= CHAPTER 14-16 ================= -->
+    <!-- ==================== CHAPTER 13-15 ==================== -->
 
     <!-- QUESTION 1 -->
     <script>
@@ -763,15 +754,13 @@ else if (gender !== null && gender.trim().toLowerCase() == "female") {
 
     <!-- QUESTION 6 -->
     <script>
-        var mixedArray = ["Alisha", 17, true];
+        var mixedArray = ["Alisha", 19, true];
     </script>
 
     <!-- QUESTION 7 -->
     <script>
         var qualifications = ["SSC", "HSC", "BCS", "BS", "BCOM", "MS", "M.Phil.", "PhD"];
-
         document.write("<br>Qualifications:<br>");
-
         for (var q = 0; q < qualifications.length; q++) {
             document.write((q + 1) + ") " + qualifications[q] + "<br>");
         }
@@ -784,7 +773,6 @@ else if (gender !== null && gender.trim().toLowerCase() == "female") {
 
         for (var s = 0; s < names.length; s++) {
             var studentPercentage = (scores[s] / 500) * 100;
-
             document.write(names[s] + " scored " + scores[s] +
                 " marks. Percentage: " + studentPercentage + "%<br>");
         }
@@ -793,62 +781,60 @@ else if (gender !== null && gender.trim().toLowerCase() == "female") {
     <!-- QUESTION 9 -->
     <script>
         var colors = ["Red", "Green", "Blue"];
-
         document.write("<br>Colors: " + colors.join(", ") + "<br>");
 
         var colorBeginning = prompt("Enter a color to add at the beginning:");
-        colors.unshift(colorBeginning);
-
+        if (colorBeginning !== null && colorBeginning.trim() !== "") {
+            colors.unshift(colorBeginning);
+        }
         document.write("After adding at beginning: " + colors.join(", ") + "<br>");
 
         var colorEnding = prompt("Enter a color to add at the end:");
-        colors.push(colorEnding);
-
+        if (colorEnding !== null && colorEnding.trim() !== "") {
+            colors.push(colorEnding);
+        }
         document.write("After adding at end: " + colors.join(", ") + "<br>");
 
         colors.unshift("Purple", "Yellow");
-
         document.write("After adding two colors at beginning: " + colors.join(", ") + "<br>");
 
         colors.shift();
-
         document.write("After deleting first color: " + colors.join(", ") + "<br>");
 
         colors.pop();
-
         document.write("After deleting last color: " + colors.join(", ") + "<br>");
 
-        var addIndex = Number(prompt("At which index do you want to add a color?"));
+        var addIndexInput = prompt("At which index do you want to add a color?");
         var addColor = prompt("Enter color name:");
-
-        colors.splice(addIndex, 0, addColor);
-
+        var addIndex = Number(addIndexInput);
+        if (addIndexInput !== null && addColor !== null && addColor.trim() !== "" && Number.isInteger(addIndex) && addIndex >= 0 && addIndex <= colors.length) {
+            colors.splice(addIndex, 0, addColor);
+        }
         document.write("After adding at selected index: " + colors.join(", ") + "<br>");
 
-        var deleteIndex = Number(prompt("At which index do you want to delete color(s)?"));
-        var deleteCount = Number(prompt("How many colors do you want to delete?"));
-
-        colors.splice(deleteIndex, deleteCount);
-
+        var deleteIndexInput = prompt("At which index do you want to delete color(s)?");
+        var deleteCountInput = prompt("How many colors do you want to delete?");
+        var deleteIndex = Number(deleteIndexInput);
+        var deleteCount = Number(deleteCountInput);
+        if (deleteIndexInput !== null && deleteCountInput !== null && Number.isInteger(deleteIndex) && Number.isInteger(deleteCount) && deleteIndex >= 0 && deleteCount >= 0) {
+            colors.splice(deleteIndex, deleteCount);
+        }
         document.write("After deleting selected colors: " + colors.join(", ") + "<br>");
     </script>
 
     <!-- QUESTION 10 -->
     <script>
         var studentScores = [320, 230, 480, 120];
-
         studentScores.sort(function(a, b) {
             return a - b;
         });
-
         document.write("<br>Sorted scores: " + studentScores.join(", ") + "<br>");
     </script>
 
     <!-- QUESTION 11 -->
     <script>
         var cities = ["Karachi", "Lahore", "Islamabad", "Quetta", "Peshawar"];
-        var selectedCities = cities.slice(1, 4);
-
+        var selectedCities = cities.slice(2, 4);
         document.write("Cities: " + cities.join(", ") + "<br>");
         document.write("Selected Cities: " + selectedCities.join(", ") + "<br>");
     </script>
@@ -857,14 +843,12 @@ else if (gender !== null && gender.trim().toLowerCase() == "female") {
     <script>
         var arr = ["This ", " is ", " my ", " cat"];
         var joinedString = arr.join("");
-
         document.write(joinedString + "<br>");
     </script>
 
     <!-- QUESTION 13 -->
     <script>
         var fifoArray = [];
-
         fifoArray.push("Keyboard");
         fifoArray.push("Mouse");
         fifoArray.push("Printer");
@@ -880,7 +864,6 @@ else if (gender !== null && gender.trim().toLowerCase() == "female") {
     <!-- QUESTION 14 -->
     <script>
         var lifoArray = [];
-
         lifoArray.push("Keyboard");
         lifoArray.push("Mouse");
         lifoArray.push("Printer");
@@ -898,16 +881,14 @@ else if (gender !== null && gender.trim().toLowerCase() == "female") {
         var manufacturers = ["Apple", "Samsung", "Motorola", "Nokia", "Sony", "Haier"];
 
         document.write("<br><select>");
-
         for (var m = 0; m < manufacturers.length; m++) {
             document.write("<option>" + manufacturers[m] + "</option>");
         }
-
         document.write("</select><br>");
     </script>
 
 
-    <!-- ================= CHAPTER 17-20 ================= -->
+    <!-- ==================== CHAPTER 17-20 ==================== -->
 
     <!-- QUESTION 1 -->
     <script>
@@ -923,7 +904,6 @@ else if (gender !== null && gender.trim().toLowerCase() == "female") {
         ];
 
         document.write("<br>Matrix:<br>");
-
         for (var row = 0; row < matrix.length; row++) {
             document.write(matrix[row].join(" ") + "<br>");
         }
@@ -932,18 +912,18 @@ else if (gender !== null && gender.trim().toLowerCase() == "female") {
     <!-- QUESTION 3 -->
     <script>
         document.write("<br>Counting:<br>");
-
         for (var count = 1; count <= 10; count++) {
             document.write(count + " ");
         }
-
         document.write("<br>");
     </script>
 
     <!-- QUESTION 4 -->
     <script>
-        var tableValue = Number(prompt("Enter table number:"));
-        var tableLength = Number(prompt("Enter table length:"));
+        var tableValueInput = prompt("Enter table number:");
+        var tableLengthInput = prompt("Enter table length:");
+        var tableValue = tableValueInput === null || tableValueInput.trim() === "" ? 5 : Number(tableValueInput);
+        var tableLength = tableLengthInput === null || tableLengthInput.trim() === "" ? 10 : Number(tableLengthInput);
 
         for (var t = 1; t <= tableLength; t++) {
             document.write(tableValue + " x " + t + " = " + (tableValue * t) + "<br>");
@@ -953,9 +933,7 @@ else if (gender !== null && gender.trim().toLowerCase() == "female") {
     <!-- QUESTION 5 -->
     <script>
         var fruits = ["apple", "banana", "mango", "orange", "strawberry"];
-
         document.write("<br>Fruits:<br>");
-
         for (var f = 0; f < fruits.length; f++) {
             document.write(fruits[f] + "<br>");
         }
@@ -964,35 +942,29 @@ else if (gender !== null && gender.trim().toLowerCase() == "female") {
     <!-- QUESTION 6 -->
     <script>
         document.write("<br>Counting: ");
-
         for (var n = 1; n <= 15; n++) {
             document.write(n + (n < 15 ? ", " : ""));
         }
 
         document.write("<br>Reverse Counting: ");
-
         for (var n = 10; n >= 1; n--) {
             document.write(n + (n > 1 ? ", " : ""));
         }
 
         document.write("<br>Even: ");
-
         for (var n = 0; n <= 20; n += 2) {
             document.write(n + (n < 20 ? ", " : ""));
         }
 
         document.write("<br>Odd: ");
-
         for (var n = 1; n < 20; n += 2) {
             document.write(n + (n < 19 ? ", " : ""));
         }
 
         document.write("<br>Series: ");
-
         for (var n = 2; n <= 20; n += 2) {
             document.write(n + "k" + (n < 20 ? ", " : ""));
         }
-
         document.write("<br>");
     </script>
 
@@ -1000,12 +972,13 @@ else if (gender !== null && gender.trim().toLowerCase() == "female") {
     <script>
         var bakeryItems = ["cake", "apple pie", "cookie", "chips", "patties"];
         var searchItem = prompt("Welcome to ABC Bakery. What do you want to order?");
-        var itemIndex = bakeryItems.indexOf(searchItem.toLowerCase());
+        var normalizedSearchItem = searchItem === null ? "" : searchItem.toLowerCase().trim();
+        var itemIndex = bakeryItems.indexOf(normalizedSearchItem);
 
         if (itemIndex !== -1) {
             alert(searchItem + " is available at index " + itemIndex + " in our bakery.");
         } else {
-            alert("We are sorry. " + searchItem + " is not available in our bakery.");
+            alert("We are sorry. " + (searchItem === null ? "Your item" : searchItem) + " is not available in our bakery.");
         }
     </script>
 
@@ -1013,7 +986,6 @@ else if (gender !== null && gender.trim().toLowerCase() == "female") {
     <script>
         var numbers = [24, 53, 78, 91, 12];
         var largestNumber = Math.max.apply(null, numbers);
-
         document.write("<br>Array: " + numbers.join(", ") + "<br>");
         document.write("The largest number is " + largestNumber + "<br>");
     </script>
@@ -1022,7 +994,6 @@ else if (gender !== null && gender.trim().toLowerCase() == "female") {
     <script>
         var numberList = [24, 53, 78, 91, 12];
         var smallestNumber = Math.min.apply(null, numberList);
-
         document.write("Array: " + numberList.join(", ") + "<br>");
         document.write("The smallest number is " + smallestNumber + "<br>");
     </script>
@@ -1030,7 +1001,6 @@ else if (gender !== null && gender.trim().toLowerCase() == "female") {
     <!-- QUESTION 10 -->
     <script>
         document.write("Multiples of 5:<br>");
-
         for (var multiple = 5; multiple <= 100; multiple += 5) {
             document.write(multiple + " ");
         }
